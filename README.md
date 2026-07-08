@@ -16,3 +16,12 @@ The first phrase deck uses common beginner vocabulary and stays close to a basic
 ## Open
 
 Open this folder in Android Studio, let Gradle sync, then run the `app` configuration on an Android device or emulator. Portuguese pronunciation depends on the Android device having a Portuguese TextToSpeech voice installed.
+
+## Documentation
+
+- [Learn Portuguese 2 requirements](docs/requirements/learn-portuguese-2-requirements.md)
+- [Learn Portuguese 2 Codex notes](docs/requirements/learn-portuguese-2-codex-notes.md)
+- [Test log](docs/testing/testlog.md)
+- [Roadmap](docs/roadmap.md)
+- [Privacy](docs/privacy.md)
+- [Security](docs/security.md)
